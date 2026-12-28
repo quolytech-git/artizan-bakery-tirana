@@ -1,0 +1,340 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-sans);
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Shared Editorial Typography Classes */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.section-pad {
+  width: 100%;
+  padding: var(--section-pad-desktop);
+}
+
+.section-inner {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.section-header-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+}
+
+.heading-xl {
+  font-family: var(--font-display);
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.heading-lg {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.heading-md {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.heading-sm {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.script-accent {
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-style: normal;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 1.15em;
+  line-height: 0.9;
+  display: inline-block;
+  padding: 0 0.06em;
+}
+
+.script-crimson {
+  color: var(--color-crimson);
+}
+
+.body-lg {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -0.005em;
+}
+
+.body-md {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.label-caps {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.eyebrow-caps {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Primary Buttons matching Bakevora exact 4px radius & 48px height */
+.btn-bakery {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 26px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    transform 0.25s var(--ease-editorial),
+    background-color 0.22s var(--ease-smooth),
+    color 0.22s var(--ease-smooth),
+    border-color 0.22s var(--ease-smooth),
+    box-shadow 0.25s var(--ease-editorial);
+}
+
+.btn-bakery:hover {
+  transform: translateY(-2px);
+}
+
+.btn-bakery:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background-color: var(--color-crimson);
+  color: var(--color-white);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-crimson-hover);
+  box-shadow: 0 10px 24px rgba(193, 10, 16, 0.25);
+}
+
+.btn-dark {
+  background-color: var(--color-ink);
+  color: var(--color-white);
+}
+
+.btn-dark:hover {
+  background-color: #272421;
+  box-shadow: 0 10px 24px rgba(13, 12, 11, 0.18);
+}
+
+.btn-light {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+}
+
+.btn-light:hover {
+  background-color: var(--color-sand);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.btn-outline-dark {
+  background-color: transparent;
+  color: var(--color-ink);
+  border-color: var(--color-border);
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--color-sand);
+  border-color: var(--color-ink);
+}
+
+/* Reveal Animations */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(36px);
+  transition:
+    opacity 0.75s var(--ease-editorial),
+    transform 0.75s var(--ease-editorial);
+  will-change: opacity, transform;
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.page-fade-in {
+  animation: pageFadeIn 0.45s var(--ease-editorial) both;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1199px) {
+  .section-pad {
+    padding: var(--section-pad-tablet);
+  }
+  .section-inner {
+    gap: 40px;
+  }
+  .heading-xl {
+    font-size: 46px;
+  }
+  .heading-lg {
+    font-size: 30px;
+  }
+  .heading-md {
+    font-size: 22px;
+  }
+  .heading-sm {
+    font-size: 17px;
+  }
+  .body-lg {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 809px) {
+  .section-pad {
+    padding: var(--section-pad-mobile);
+  }
+  .section-inner {
+    gap: 32px;
+  }
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .heading-xl {
+    font-size: 36px;
+  }
+  .heading-lg {
+    font-size: 26px;
+  }
+  .heading-md {
+    font-size: 20px;
+  }
+  .body-lg {
+    font-size: 16px;
+  }
+  .body-md {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

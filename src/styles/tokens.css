@@ -1,0 +1,37 @@
+:root {
+  /* Exact Bakevora Palette */
+  --color-crimson: #c10a10;
+  --color-crimson-hover: #a5080d;
+  --color-ink: #0d0c0b;
+  --color-cream: #fbf5ec;
+  --color-cream-wash: rgba(251, 245, 236, 0.62);
+  --color-sand: #f1e9dc;
+  --color-white: #ffffff;
+  --color-espresso: #1d1b19;
+  --color-taupe: #6b645b;
+  --color-stone: #b5aea4;
+  --color-border: #e2d8c9;
+  --color-border-dark: #33302c;
+  --color-gold: #e5a01d;
+
+  /* Typography */
+  --font-display: 'Bodoni Moda', Georgia, serif;
+  --font-script: 'Pinyon Script', cursive;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout */
+  --max-width: 1320px;
+  --section-pad-desktop: 110px 40px;
+  --section-pad-tablet: 80px 32px;
+  --section-pad-mobile: 64px 20px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.44, 0, 0.56, 1);
+}
