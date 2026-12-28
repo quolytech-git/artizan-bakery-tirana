@@ -1,0 +1,468 @@
+/* ==================== CUSTOM CAKES STUDIO ==================== */
+.cake-studio-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.cake-preview-card {
+  background-color: var(--color-espresso);
+  border: 1px solid var(--color-border-dark);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  position: sticky;
+  top: 96px;
+}
+
+.cake-preview-photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.cake-preview-img {
+  animation: fadeBackdrop 0.4s ease both;
+}
+
+.cake-preview-kicker {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(13, 12, 11, 0.78);
+  backdrop-filter: blur(6px);
+  color: var(--color-white);
+  font-size: 10px;
+}
+
+.cake-plaque-overlay {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 22px;
+  border-radius: var(--radius-pill);
+  background-color: rgba(251, 245, 236, 0.94);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+  max-width: 90%;
+  text-align: center;
+}
+
+.cake-plaque-script {
+  font-family: var(--font-script);
+  font-size: 28px;
+  color: var(--color-crimson);
+  line-height: 1;
+}
+
+.cake-preview-meta {
+  padding: 0 6px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cake-preview-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cake-preview-occasion {
+  color: var(--color-stone);
+}
+
+.cake-preview-price {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.cake-preview-title {
+  color: var(--color-white);
+}
+
+.cake-controls-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cake-step-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cake-step-label {
+  color: var(--color-stone);
+}
+
+.cake-chips-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.cake-chip {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.cake-chip.is-active {
+  background-color: var(--color-crimson);
+  border-color: var(--color-crimson);
+}
+
+.cake-size-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cake-size-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+  transition: all 0.2s ease;
+}
+
+.cake-size-btn.is-active {
+  border-color: var(--color-crimson);
+  background-color: rgba(193, 10, 16, 0.16);
+}
+
+.cake-size-price {
+  font-family: var(--font-display);
+  font-size: 18px;
+}
+
+.cake-flavor-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cake-flavor-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.cake-flavor-btn.is-active {
+  border-color: var(--color-crimson);
+  background-color: rgba(193, 10, 16, 0.16);
+}
+
+.cake-flavor-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  flex-shrink: 0;
+}
+
+.cake-inscription-input {
+  height: 48px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-espresso);
+  color: var(--color-white);
+  font-size: 15px;
+}
+
+.cake-inscription-input::placeholder {
+  color: var(--color-stone);
+}
+
+.cake-inscription-input:focus {
+  outline: none;
+  border-color: var(--color-crimson);
+}
+
+.cake-submit-btn {
+  width: 100%;
+  height: 52px;
+}
+
+.cake-submit-btn.is-added {
+  background-color: #16803d;
+  color: var(--color-white);
+}
+
+/* ==================== JOURNAL PAGE ==================== */
+.oven-schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.oven-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-cream);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  gap: 14px;
+  transition: transform 0.35s var(--ease-editorial), border-color 0.25s ease;
+}
+
+.oven-card.is-current {
+  border-color: var(--color-crimson);
+  box-shadow: 0 12px 28px rgba(193, 10, 16, 0.1);
+}
+
+.oven-card:hover {
+  transform: translateY(-4px);
+}
+
+.oven-photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.oven-card:hover .hover-zoom-img {
+  transform: scale(1.06);
+}
+
+.oven-time-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-ink);
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.oven-status-pill {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-crimson);
+  color: var(--color-white);
+  font-size: 10px;
+}
+
+.oven-card-body {
+  padding: 0 6px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.oven-items-text {
+  color: var(--color-taupe);
+}
+
+.journal-articles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.journal-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  gap: 16px;
+  transition: transform 0.35s var(--ease-editorial), box-shadow 0.35s ease;
+}
+
+.journal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(13, 12, 11, 0.06);
+}
+
+.journal-photo-wrap {
+  width: 100%;
+  height: 250px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.journal-card:hover .hover-zoom-img {
+  transform: scale(1.05);
+}
+
+.journal-card-body {
+  flex: 1;
+  padding: 0 6px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.journal-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.journal-tag {
+  color: var(--color-crimson);
+}
+
+.journal-read-time {
+  color: var(--color-taupe);
+}
+
+.journal-excerpt {
+  color: var(--color-taupe);
+}
+
+.journal-full-body {
+  color: var(--color-espresso);
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.journal-toggle-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  border: none;
+  background: transparent;
+  padding: 4px 0 0;
+  color: var(--color-crimson);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ==================== LOOKBOOK GALLERY PAGE ==================== */
+.lookbook-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.lookbook-tab {
+  height: 42px;
+  padding: 0 18px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  transition: all 0.2s ease;
+}
+
+.lookbook-tab:hover {
+  border-color: var(--color-ink);
+}
+
+.lookbook-tab.is-active {
+  background-color: var(--color-crimson);
+  border-color: var(--color-crimson);
+  color: var(--color-white);
+}
+
+.lookbook-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.lookbook-card {
+  position: relative;
+  height: 360px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: flex-end;
+  text-align: left;
+  background-color: var(--color-espresso);
+}
+
+.lookbook-card:nth-child(4n + 1) {
+  height: 410px;
+}
+
+.lookbook-card:hover .hover-zoom-img {
+  transform: scale(1.06);
+}
+
+.lookbook-lightbox-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+}
+
+@media (max-width: 1199px) {
+  .cake-studio-grid {
+    grid-template-columns: 1fr;
+  }
+  .cake-preview-card {
+    position: static;
+  }
+  .oven-schedule-grid,
+  .journal-articles-grid,
+  .lookbook-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 809px) {
+  .cake-preview-photo-wrap {
+    height: 310px;
+  }
+  .cake-chips-grid,
+  .oven-schedule-grid,
+  .journal-articles-grid,
+  .lookbook-grid {
+    grid-template-columns: 1fr;
+  }
+  .lookbook-card,
+  .lookbook-card:nth-child(4n + 1) {
+    height: 280px;
+  }
+}
