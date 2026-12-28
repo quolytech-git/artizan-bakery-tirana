@@ -18,6 +18,8 @@ import { AboutPage } from './pages/AboutPage';
 import { TeamPage } from './pages/TeamPage';
 import { ContactPage } from './pages/ContactPage';
 import { CustomCakesPage } from './pages/CustomCakesPage';
+import { JournalPage } from './pages/JournalPage';
+import { GalleryPage } from './pages/GalleryPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -49,6 +51,8 @@ function App() {
             <Route path="/menu/:slug" element={<ProductDetailPage />} />
             <Route path="/our-team" element={<TeamPage />} />
             <Route path="/custom-cakes" element={<CustomCakesPage />} />
+            <Route path="/journal" element={<JournalPage />} />
+            <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
