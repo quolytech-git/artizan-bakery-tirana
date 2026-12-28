@@ -5,6 +5,7 @@ import { OrderProvider } from './context/OrderContext';
 import { ReviewProvider } from './context/ReviewContext';
 import { LoadingScreen } from './components/LoadingScreen';
 import { Navbar } from './components/Navbar';
+import { Footer } from './components/Footer';
 import { OrderDrawer } from './components/OrderDrawer';
 import { GoogleReviewModal } from './components/GoogleReviewModal';
 import { GoogleReviewReminder } from './components/GoogleReviewReminder';
@@ -45,6 +46,7 @@ function App() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
+          <Footer />
         </ReviewProvider>
       </OrderProvider>
     </LanguageProvider>
