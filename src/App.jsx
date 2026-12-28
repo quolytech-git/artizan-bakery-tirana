@@ -6,22 +6,22 @@ import { useLanguage } from './hooks/useAppContexts';
 import { LoadingScreen } from './components/LoadingScreen';
 import { Navbar } from './components/Navbar';
 import { OrderDrawer } from './components/OrderDrawer';
-import { Reveal, RichHeading } from './components/Reveal';
+import { HeroSection } from './components/HeroSection';
+import { MarqueeTicker } from './components/MarqueeTicker';
+import { FeaturedFavorite } from './components/FeaturedFavorite';
+import { CategoriesSection } from './components/CategoriesSection';
+import { FeaturedProducts } from './components/FeaturedProducts';
+import './components/HomeSections.css';
 
-function PlaceholderPage() {
+function HomePreview() {
   const { t } = useLanguage();
   return (
-    <main className="section-pad">
-      <div className="section-inner">
-        <Reveal>
-          <RichHeading
-            as="h1"
-            pre={t.home.heroLine1Before}
-            script={t.home.heroLine1Script}
-            post={t.home.heroLine1After}
-          />
-        </Reveal>
-      </div>
+    <main>
+      <HeroSection />
+      <MarqueeTicker text={t.home.marquee} />
+      <FeaturedFavorite />
+      <CategoriesSection />
+      <FeaturedProducts />
     </main>
   );
 }
@@ -36,7 +36,7 @@ function App() {
         <Navbar />
         <OrderDrawer />
         <Routes>
-          <Route path="*" element={<PlaceholderPage />} />
+          <Route path="*" element={<HomePreview />} />
         </Routes>
       </OrderProvider>
     </LanguageProvider>
