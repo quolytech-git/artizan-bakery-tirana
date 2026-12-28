@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { ShoppingBag, Globe } from 'lucide-react';
+import { ShoppingBag, Globe, ChevronDown } from 'lucide-react';
 import { useLanguage, useOrder } from '../hooks/useAppContexts';
 import { BrandEmblem } from './BrandEmblem';
 import './Navbar.css';
@@ -9,11 +9,14 @@ export function Navbar() {
   const { lang, setLang, t } = useLanguage();
   const { totalCount, openDrawer } = useOrder();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [exploreOpen, setExploreOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { pathname } = useLocation();
+  const exploreRef = useRef(null);
 
   useEffect(() => {
     setMobileOpen(false);
+    setExploreOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -23,8 +26,20 @@ export function Navbar() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  useEffect(() => {
+    const onClickOutside = (e) => {
+      if (exploreRef.current && !exploreRef.current.contains(e.target)) {
+        setExploreOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onClickOutside);
+    return () => document.removeEventListener('mousedown', onClickOutside);
+  }, []);
+
   const navClass = ({ isActive }) =>
     `nav-link ${isActive ? 'is-active' : ''}`.trim();
+
+  const isExploreActive = ['/custom-cakes', '/journal', '/gallery'].includes(pathname);
 
   return (
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''} ${mobileOpen ? 'is-open' : ''}`}>
@@ -40,6 +55,35 @@ export function Navbar() {
           <NavLink to="/menu" className={navClass}>
             {t.nav.menu}
           </NavLink>
+
+          <div
+            ref={exploreRef}
+            className={`nav-dropdown-wrap ${exploreOpen ? 'is-open' : ''}`}
+          >
+            <button
+              type="button"
+              className={`nav-link nav-dropdown-trigger ${isExploreActive ? 'is-active' : ''}`}
+              aria-expanded={exploreOpen}
+              onClick={() => setExploreOpen((v) => !v)}
+            >
+              <span>{t.nav.more}</span>
+              <ChevronDown size={13} className="nav-chevron" />
+            </button>
+
+            {exploreOpen && (
+              <div className="nav-dropdown-menu" role="menu">
+                <NavLink to="/custom-cakes" className="nav-dropdown-item" role="menuitem">
+                  {t.nav.customCakes}
+                </NavLink>
+                <NavLink to="/journal" className="nav-dropdown-item" role="menuitem">
+                  {t.nav.journal}
+                </NavLink>
+                <NavLink to="/gallery" className="nav-dropdown-item" role="menuitem">
+                  {t.nav.gallery}
+                </NavLink>
+              </div>
+            )}
+          </div>
         </nav>
 
         {/* Brand Wordmark */}
@@ -133,6 +177,15 @@ export function Navbar() {
           </NavLink>
           <NavLink to="/menu" className={navClass}>
             {t.nav.menu}
+          </NavLink>
+          <NavLink to="/custom-cakes" className={navClass}>
+            {t.nav.customCakes}
+          </NavLink>
+          <NavLink to="/journal" className={navClass}>
+            {t.nav.journal}
+          </NavLink>
+          <NavLink to="/gallery" className={navClass}>
+            {t.nav.gallery}
           </NavLink>
           <NavLink to="/our-team" className={navClass}>
             {t.nav.team}

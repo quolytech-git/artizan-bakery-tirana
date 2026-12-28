@@ -54,6 +54,15 @@ export function Footer() {
             <Link to="/menu" className="body-sm footer-link">
               {t.nav.menu}
             </Link>
+            <Link to="/custom-cakes" className="body-sm footer-link">
+              {t.nav.customCakes}
+            </Link>
+            <Link to="/journal" className="body-sm footer-link">
+              {t.nav.journal}
+            </Link>
+            <Link to="/gallery" className="body-sm footer-link">
+              {t.nav.gallery}
+            </Link>
             <Link to="/our-team" className="body-sm footer-link">
               {t.nav.team}
             </Link>

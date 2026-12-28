@@ -189,8 +189,8 @@ export function MenuPage() {
             <div className="menu-custom-note">
               <h4 className="heading-sm menu-note-title">{t.menuPage.noteHeading}</h4>
               <p className="body-sm menu-note-body">{t.menuPage.noteBody}</p>
-              <Link to="/contact" className="eyebrow-caps menu-note-link">
-                {t.nav.contact} →
+              <Link to="/custom-cakes" className="eyebrow-caps menu-note-link">
+                {t.nav.customCakes} →
               </Link>
             </div>
           </div>
