@@ -86,10 +86,15 @@ export function Navbar() {
           </div>
         </nav>
 
-        {/* Brand Wordmark */}
+        {/* Brand Wordmark Crest Lockup */}
         <Link to="/" className="nav-logo" aria-label={t.brand.name}>
-          <BrandEmblem size={24} className="nav-logo-emblem" />
-          <span className="nav-logo-text">{t.brand.name}</span>
+          <span className="nav-logo-badge">
+            <BrandEmblem size={30} className="nav-logo-emblem" />
+          </span>
+          <span className="nav-logo-wordmark">
+            <span className="nav-logo-main">Artizan</span>
+            <span className="nav-logo-script">Bakery</span>
+          </span>
         </Link>
 
         {/* Desktop Right Links & Actions */}

@@ -58,6 +58,12 @@
   animation: drawStroke 0.85s var(--ease-editorial) 0.28s forwards;
 }
 
+.emblem-draw-3 {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: drawStroke 0.65s var(--ease-editorial) 0.48s forwards;
+}
+
 .emblem-sparkle {
   opacity: 0;
   transform-origin: center;
