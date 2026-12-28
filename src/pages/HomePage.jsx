@@ -4,6 +4,7 @@ import { MarqueeTicker } from '../components/MarqueeTicker';
 import { FeaturedFavorite } from '../components/FeaturedFavorite';
 import { CategoriesSection } from '../components/CategoriesSection';
 import { FeaturedProducts } from '../components/FeaturedProducts';
+import { PairingsSection } from '../components/PairingsSection';
 import { AboutPreview } from '../components/AboutPreview';
 import { WhyChooseUs } from '../components/WhyChooseUs';
 import { StatsSection } from '../components/StatsSection';
@@ -27,6 +28,7 @@ export function HomePage() {
       <FeaturedFavorite />
       <CategoriesSection />
       <FeaturedProducts />
+      <PairingsSection />
       <AboutPreview />
       <WhyChooseUs />
       <StatsSection onOpenReviews={openReviewsModal} />

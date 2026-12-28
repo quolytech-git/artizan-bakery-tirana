@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { GALLERY_ITEMS } from '../data/bakeryData';
 import { useLanguage } from '../hooks/useAppContexts';
@@ -12,12 +13,19 @@ export function GallerySection({ compact = false }) {
   return (
     <section className="section-pad bg-white">
       <div className="section-inner">
-        <Reveal className="section-title-cap">
-          <RichHeading
-            pre={compact ? t.productDetail.galleryPre : t.home.galleryPre}
-            script={compact ? t.productDetail.galleryScript : t.home.galleryScript}
-            post={compact ? t.productDetail.galleryPost : t.home.galleryPost}
-          />
+        <Reveal className="section-header-row">
+          <div className="section-title-cap">
+            <RichHeading
+              pre={compact ? t.productDetail.galleryPre : t.home.galleryPre}
+              script={compact ? t.productDetail.galleryScript : t.home.galleryScript}
+              post={compact ? t.productDetail.galleryPost : t.home.galleryPost}
+            />
+          </div>
+          {!compact && (
+            <Link to="/gallery" className="btn-bakery btn-dark">
+              {t.home.galleryFullBtn}
+            </Link>
+          )}
         </Reveal>
 
         <div className="gallery-grid">
