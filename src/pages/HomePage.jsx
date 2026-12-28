@@ -1,4 +1,4 @@
-import { useLanguage } from '../hooks/useAppContexts';
+import { useLanguage, useReviews } from '../hooks/useAppContexts';
 import { HeroSection } from '../components/HeroSection';
 import { MarqueeTicker } from '../components/MarqueeTicker';
 import { FeaturedFavorite } from '../components/FeaturedFavorite';
@@ -16,8 +16,9 @@ import { FinalCTA } from '../components/FinalCTA';
 import '../components/HomeSections.css';
 import '../components/HomeSectionsExtended.css';
 
-export function HomePage({ reviews, onOpenReviews }) {
+export function HomePage() {
   const { t } = useLanguage();
+  const { reviews, openReviewsModal } = useReviews();
 
   return (
     <main className="page-fade-in">
@@ -28,11 +29,11 @@ export function HomePage({ reviews, onOpenReviews }) {
       <FeaturedProducts />
       <AboutPreview />
       <WhyChooseUs />
-      <StatsSection onOpenReviews={onOpenReviews} />
+      <StatsSection onOpenReviews={openReviewsModal} />
       <CraftExperience />
       <SupportHighlight />
       <DrinksShowcase />
-      <TestimonialsSection reviews={reviews} onOpenReviews={onOpenReviews} />
+      <TestimonialsSection reviews={reviews} onOpenReviews={openReviewsModal} />
       <GallerySection />
       <FinalCTA />
     </main>
