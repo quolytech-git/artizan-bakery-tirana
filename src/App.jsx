@@ -11,6 +11,9 @@ import { GoogleReviewReminder } from './components/GoogleReviewReminder';
 import { HomePage } from './pages/HomePage';
 import { MenuPage } from './pages/MenuPage';
 import { ProductDetailPage } from './pages/ProductDetailPage';
+import { AboutPage } from './pages/AboutPage';
+import { TeamPage } from './pages/TeamPage';
+import { ContactPage } from './pages/ContactPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -35,8 +38,11 @@ function App() {
           <GoogleReviewReminder />
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/about" element={<AboutPage />} />
             <Route path="/menu" element={<MenuPage />} />
             <Route path="/menu/:slug" element={<ProductDetailPage />} />
+            <Route path="/our-team" element={<TeamPage />} />
+            <Route path="/contact" element={<ContactPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
         </ReviewProvider>
