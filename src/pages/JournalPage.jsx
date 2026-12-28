@@ -38,7 +38,7 @@ export function JournalPage() {
           <Reveal delay={120} className="subhero-banner-frame">
             <img
               src={BAKERY_IMAGES.journalHero}
-              alt="Artizan Bakery morning laminated croissants"
+              alt="Trinikum morning laminated croissants"
               className="cover-img hover-zoom-img"
             />
           </Reveal>

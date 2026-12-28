@@ -39,7 +39,7 @@ export function AboutPage() {
           <Reveal delay={120} className="subhero-banner-frame">
             <img
               src={BAKERY_IMAGES.aboutHero}
-              alt="Artizan Bakery bakehouse table"
+              alt="Trinikum bakehouse table"
               className="cover-img hover-zoom-img"
             />
           </Reveal>
@@ -117,7 +117,7 @@ export function AboutPage() {
             <Reveal delay={100} className="support-image-box">
               <img
                 src={BAKERY_IMAGES.aboutCrew}
-                alt="Artizan Bakery bakers and baristas"
+                alt="Trinikum bakers and baristas"
                 className="cover-img hover-zoom-img"
                 loading="lazy"
               />

@@ -33,7 +33,7 @@ export function AboutPreview() {
       <div className="about-preview-media">
         <img
           src={BAKERY_IMAGES.aboutPreview}
-          alt="Artizan Bakery artisan baking process"
+          alt="Trinikum artisan baking process"
           className="cover-img"
           loading="lazy"
         />

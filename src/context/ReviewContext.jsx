@@ -77,7 +77,7 @@ export function ReviewProvider({ children }) {
       rating,
       date: 'Just now',
       favoriteSlug: matched?.slug || 'butter-croissant',
-      favorite: matched ? matched.name : { en: 'Artizan Bakery', sq: 'Artizan Bakery' },
+      favorite: matched ? matched.name : { en: 'Trinikum', sq: 'Trinikum' },
       image: matched?.images[0] || INITIAL_TESTIMONIALS[0].image,
       quote: `“${comment.trim()}”`,
       source: 'Google',

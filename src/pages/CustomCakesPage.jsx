@@ -73,7 +73,7 @@ export function CustomCakesPage() {
           <Reveal delay={120} className="subhero-banner-frame">
             <img
               src={BAKERY_IMAGES.cakesHero}
-              alt="Custom celebration cakes at Artizan Bakery"
+              alt="Custom celebration cakes at Trinikum"
               className="cover-img hover-zoom-img"
             />
           </Reveal>

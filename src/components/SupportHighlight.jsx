@@ -13,7 +13,7 @@ export function SupportHighlight() {
           <Reveal className="support-image-box">
             <img
               src={BAKERY_IMAGES.supportHighlight}
-              alt="Fresh espresso poured at Artizan Bakery"
+              alt="Fresh espresso poured at Trinikum"
               className="cover-img hover-zoom-img"
               loading="lazy"
             />

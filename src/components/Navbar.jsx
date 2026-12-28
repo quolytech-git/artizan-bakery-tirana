@@ -92,8 +92,8 @@ export function Navbar() {
             <BrandEmblem size={30} className="nav-logo-emblem" />
           </span>
           <span className="nav-logo-wordmark">
-            <span className="nav-logo-main">Artizan</span>
-            <span className="nav-logo-script">Bakery</span>
+            <span className="nav-logo-main">Trinikum</span>
+            <span className="nav-logo-script">Tirana</span>
           </span>
         </Link>
 

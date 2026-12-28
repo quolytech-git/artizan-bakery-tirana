@@ -138,7 +138,7 @@ export function Footer() {
         {/* Giant Editorial Wordmark */}
         <div className="footer-wordmark-wrap" aria-hidden="true">
           <span className="footer-wordmark">
-            Artizan <span className="footer-wordmark-script">Bakery</span>
+            Trinikum <span className="footer-wordmark-script">Tirana</span>
           </span>
         </div>
 

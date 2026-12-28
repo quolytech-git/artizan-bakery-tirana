@@ -116,7 +116,7 @@ export function TestimonialsSection({ reviews = INITIAL_TESTIMONIALS, onOpenRevi
                       </Link>
                     ) : (
                       <span className="eyebrow-caps testimonial-fav">
-                        {item.favorite?.[lang] || item.favorite || 'Artizan Bakery'}
+                        {item.favorite?.[lang] || item.favorite || 'Trinikum'}
                       </span>
                     )}
                   </div>

@@ -901,8 +901,8 @@ export const JOURNAL_ARTICLES = [
       sq: 'Që nga ekspresi i parë i mëngjesit te tortat familjare të fundjavës, çdo detaj fton qetësi.',
     },
     body: {
-      en: 'We designed Artizan Bakery around warmth you can smell from the sidewalk—open pastry counters, stoneware cups, and playlists tuned to quiet mornings. Thank you to our Tirana neighbors for sharing 340+ kind reviews with us.',
-      sq: 'E projektuam Artizan Bakery rreth ngrohtësisë që ndihet që në trotuar—banak të hapur, filxhanë qeramike dhe muzikë të qetë mëngjesi. Faleminderit fqinjëve tanë në Tiranë për mbi 340 vlerësime të ngrohta.',
+      en: 'We designed Trinikum around warmth you can smell from the sidewalk—open pastry counters, stoneware cups, and playlists tuned to quiet mornings. Thank you to our Tirana neighbors for sharing 340+ kind reviews with us.',
+      sq: 'E projektuam Trinikum rreth ngrohtësisë që ndihet që në trotuar—banak të hapur, filxhanë qeramike dhe muzikë të qetë mëngjesi. Faleminderit fqinjëve tanë në Tiranë për mbi 340 vlerësime të ngrohta.',
     },
   },
 ];
@@ -1182,8 +1182,8 @@ export const ABOUT_TIMELINE = [
     year: '2022',
     title: { en: 'The First Batch', sq: 'Pjekja e Parë' },
     description: {
-      en: 'Artizan Bakery began as a small-batch baking dream built around timeless butter pastry recipes.',
-      sq: 'Artizan Bakery lindi si një ide artizanale rreth disa recetave të dashura të brumit me gjalpë.',
+      en: 'Trinikum began as a small-batch baking dream built around timeless butter pastry recipes.',
+      sq: 'Trinikum lindi si një ide artizanale rreth disa recetave të dashura të brumit me gjalpë.',
     },
   },
   {

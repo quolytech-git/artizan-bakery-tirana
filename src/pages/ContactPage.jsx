@@ -151,7 +151,7 @@ export function ContactPage() {
             <Reveal className="contact-form-photo">
               <img
                 src={BAKERY_IMAGES.contactForm}
-                alt="Fresh baked pastries at Artizan Bakery"
+                alt="Fresh baked pastries at Trinikum"
                 className="cover-img hover-zoom-img"
                 loading="lazy"
               />
@@ -278,7 +278,7 @@ export function ContactPage() {
             <Reveal className="support-image-box">
               <img
                 src={BAKERY_IMAGES.contactVisit}
-                alt="Cozy interior seating at Artizan Bakery Tirana"
+                alt="Cozy interior seating at Trinikum Tirana"
                 className="cover-img hover-zoom-img"
                 loading="lazy"
               />

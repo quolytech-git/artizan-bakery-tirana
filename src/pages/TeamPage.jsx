@@ -33,7 +33,7 @@ export function TeamPage() {
           <Reveal delay={120} className="subhero-banner-frame">
             <img
               src={BAKERY_IMAGES.teamHero}
-              alt="Artizan Bakery team smiling together"
+              alt="Trinikum team smiling together"
               className="cover-img hover-zoom-img"
             />
           </Reveal>
