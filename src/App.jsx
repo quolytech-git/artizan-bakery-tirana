@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { Route, Routes } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { Route, Routes, useLocation } from 'react-router-dom';
 import { LanguageProvider } from './context/LanguageContext';
 import { OrderProvider } from './context/OrderContext';
 import { ReviewProvider } from './context/ReviewContext';
@@ -9,6 +9,16 @@ import { OrderDrawer } from './components/OrderDrawer';
 import { GoogleReviewModal } from './components/GoogleReviewModal';
 import { GoogleReviewReminder } from './components/GoogleReviewReminder';
 import { HomePage } from './pages/HomePage';
+import { MenuPage } from './pages/MenuPage';
+import { ProductDetailPage } from './pages/ProductDetailPage';
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
 
 function App() {
   const [loaded, setLoaded] = useState(false);
@@ -17,12 +27,16 @@ function App() {
     <LanguageProvider>
       <OrderProvider>
         <ReviewProvider>
+          <ScrollToTop />
           {!loaded && <LoadingScreen onDone={() => setLoaded(true)} />}
           <Navbar />
           <OrderDrawer />
           <GoogleReviewModal />
           <GoogleReviewReminder />
           <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/menu" element={<MenuPage />} />
+            <Route path="/menu/:slug" element={<ProductDetailPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
         </ReviewProvider>
