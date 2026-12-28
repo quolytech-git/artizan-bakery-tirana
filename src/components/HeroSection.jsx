@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BAKERY_IMAGES } from '../data/bakeryData';
 import { useLanguage } from '../hooks/useAppContexts';
+import { RotatingStamp } from './RotatingStamp';
 
 function ScriptOverlayLetter({ letter, variant = 'w' }) {
   return (
@@ -38,6 +39,11 @@ export function HeroSection() {
       <div className="hero-cream-wash" aria-hidden="true" />
 
       <div className="hero-content">
+        <Link to="/journal" className="hero-live-pill">
+          <span className="hero-live-dot" aria-hidden="true" />
+          <span>{t.home.liveOvenPill}</span>
+        </Link>
+
         <div className="hero-headline-wrap">
           <h1 className="hero-heading">
             <span className="hero-line">
@@ -95,8 +101,9 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Hand-Drawn Flourish + Signature */}
+          {/* Right Hand-Drawn Flourish + Rotating Stamp + Signature */}
           <div className="hero-signature">
+            <RotatingStamp text={t.home.stampRing} size={94} className="hero-stamp-badge" />
             <div className="hero-flourish-wrap" aria-hidden="true">
               <svg viewBox="0 0 96 72" fill="none" className="hero-flourish-svg">
                 <path

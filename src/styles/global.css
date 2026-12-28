@@ -173,6 +173,8 @@ img {
 
 /* Primary Buttons matching Bakevora exact 4px radius & 48px height */
 .btn-bakery {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -194,6 +196,20 @@ img {
     color 0.22s var(--ease-smooth),
     border-color 0.22s var(--ease-smooth),
     box-shadow 0.25s var(--ease-editorial);
+}
+
+.btn-bakery::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.22) 50%, transparent 75%);
+  transform: translateX(-120%);
+  transition: transform 0.65s var(--ease-editorial);
+  pointer-events: none;
+}
+
+.btn-bakery:hover::before {
+  transform: translateX(120%);
 }
 
 .btn-bakery:hover {

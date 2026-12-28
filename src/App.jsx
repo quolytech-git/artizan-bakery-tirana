@@ -4,6 +4,8 @@ import { LanguageProvider } from './context/LanguageContext';
 import { OrderProvider } from './context/OrderContext';
 import { ReviewProvider } from './context/ReviewContext';
 import { LoadingScreen } from './components/LoadingScreen';
+import { ScrollProgressBar } from './components/ScrollProgressBar';
+import { BackToTop } from './components/BackToTop';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { OrderDrawer } from './components/OrderDrawer';
@@ -32,11 +34,13 @@ function App() {
       <OrderProvider>
         <ReviewProvider>
           <ScrollToTop />
+          <ScrollProgressBar />
           {!loaded && <LoadingScreen onDone={() => setLoaded(true)} />}
           <Navbar />
           <OrderDrawer />
           <GoogleReviewModal />
           <GoogleReviewReminder />
+          <BackToTop />
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
