@@ -11,6 +11,11 @@ export const BAKERY_IMAGES = {
   teamHero: 'https://framerusercontent.com/images/NeoCtXoMUaPDw1Rc5ZtrOXiPGGo.jpg?width=1400&height=933',
   contactForm: 'https://framerusercontent.com/images/wFD5dEmMnf37fpkVcP3aM1fROgM.jpg?width=1400&height=1750',
   contactVisit: 'https://framerusercontent.com/images/JGLQD7gaM5UFIXRchKrL4mNQeGw.jpg?width=1400&height=2100',
+  cakesHero: 'https://framerusercontent.com/images/aDQwHNmAbPm5cRtXpispFjbWs6E.jpg?width=1400&height=933',
+  cakesSpread: 'https://framerusercontent.com/images/jlebu6kbto6UyFFJXEyRudMuWg.jpg?width=1400&height=933',
+  journalHero: 'https://framerusercontent.com/images/ytVKCFJ9kTRwvXN6TtVazbP0qjk.jpg?width=1400&height=933',
+  journalCoffee: 'https://framerusercontent.com/images/81KjztRiWkp7TNW6Yo52AOeQJE.jpg?width=1400&height=933',
+  journalMorning: 'https://framerusercontent.com/images/QDkDL3bupitc8upXd4lcK8MKo.jpg?width=1400&height=933',
 };
 
 export const CATEGORIES = [
@@ -712,36 +717,326 @@ export const MENU_PRODUCTS = [
   },
 ];
 
+export const ARTISAN_PAIRINGS = [
+  {
+    id: 'morning-classic',
+    badge: { en: '07:00 AM Ritual', sq: 'Rituali i Mëngjesit' },
+    title: { en: 'The Tirana Morning Duo', sq: 'Dyshja e Mëngjesit' },
+    subtitle: {
+      en: 'Flaky Butter Croissant + Velvety Flat White pulled to order.',
+      sq: 'Kroasant krokant me gjalpë + Flat White e mëndafshtë.',
+    },
+    price: 7.25,
+    savings: { en: 'Save €0.50 as a pairing', sq: 'Kurseni €0.50 si kombinim' },
+    pastrySlug: 'butter-croissant',
+    drinkSlug: 'flat-white',
+    images: [
+      'https://framerusercontent.com/images/ytVKCFJ9kTRwvXN6TtVazbP0qjk.jpg?width=1400&height=933',
+      'https://framerusercontent.com/images/mMC0Rnx4vK6vOPvsAMnc33rDCbc.jpg?width=1400&height=933',
+    ],
+  },
+  {
+    id: 'sweet-afternoon',
+    badge: { en: 'Afternoon Pick-Me-Up', sq: 'Pushimi i Pasdites' },
+    title: { en: 'Swirl & Chill Set', sq: 'Ëmbëlsi & Freski' },
+    subtitle: {
+      en: 'Warm glazed Cinnamon Roll paired with an Iced Caramel Latte.',
+      sq: 'Role e ngrohtë me kanellë shoqëruar me Latte Karamel të ftohtë.',
+    },
+    price: 8.9,
+    savings: { en: 'Save €0.60 as a pairing', sq: 'Kurseni €0.60 si kombinim' },
+    pastrySlug: 'cinnamon-roll',
+    drinkSlug: 'iced-caramel-latte',
+    images: [
+      'https://framerusercontent.com/images/QDkDL3bupitc8upXd4lcK8MKo.jpg?width=1400&height=933',
+      'https://framerusercontent.com/images/TDj9WvahmG2C6MPhu8iPxsWpeo.jpg?width=1400&height=933',
+    ],
+  },
+  {
+    id: 'weekend-celebration',
+    badge: { en: 'Table Favorite', sq: 'E Preferuara e Tryezës' },
+    title: { en: 'Berry & Matcha Moment', sq: 'Moment me Fruta & Matcha' },
+    subtitle: {
+      en: 'Airy Vanilla Berry Cake slice alongside hand-whisked Matcha Latte.',
+      sq: 'Fetë Torte me Vanilje e Fruta Pylli pranë një Matcha Latte.',
+    },
+    price: 10.75,
+    savings: { en: 'Save €0.75 as a pairing', sq: 'Kurseni €0.75 si kombinim' },
+    pastrySlug: 'vanilla-berry-cake',
+    drinkSlug: 'matcha-latte',
+    images: [
+      'https://framerusercontent.com/images/aDQwHNmAbPm5cRtXpispFjbWs6E.jpg?width=1400&height=933',
+      'https://framerusercontent.com/images/4UVYNopJtoGqThoLtSvryHFyADk.jpg?width=1400&height=933',
+    ],
+  },
+];
+
+export const CUSTOM_CAKE_OPTIONS = {
+  occasions: [
+    { id: 'birthday', label: { en: 'Birthday Celebration', sq: 'Ditëlindje' } },
+    { id: 'wedding', label: { en: 'Intimate Wedding', sq: 'Dasmë Intime' } },
+    { id: 'brunch', label: { en: 'Tirana Brunch Box', sq: 'Kuti Brunch Tiranë' } },
+    { id: 'corporate', label: { en: 'Studio / Office Box', sq: 'Kuti për Zyrë' } },
+  ],
+  sizes: [
+    { id: 'petite', guests: '6–8', price: 32, label: { en: 'Petite Round (6–8 guests)', sq: 'E Vogël (6–8 persona)' } },
+    { id: 'classic', guests: '12–16', price: 54, label: { en: 'Signature Two-Layer (12–16)', sq: 'Klasike me 2 Shtresa (12–16)' } },
+    { id: 'tiered', guests: '24–30', price: 88, label: { en: 'Celebration Tiered (24–30)', sq: 'Tortë Festive (24–30)' } },
+  ],
+  flavors: [
+    {
+      id: 'vanilla-berry',
+      name: { en: 'Madagascar Vanilla & Wild Berries', sq: 'Vanilje & Fruta Pylli' },
+      image: 'https://framerusercontent.com/images/klGPQ3qDkCrkkybA4H4BFDxu5D0.jpg?width=1400&height=1867',
+      accent: '#c10a10',
+    },
+    {
+      id: 'dark-fudge',
+      name: { en: '70% Belgian Chocolate Fudge', sq: 'Çokollatë e Zezë 70% Ganache' },
+      image: 'https://framerusercontent.com/images/jlebu6kbto6UyFFJXEyRudMuWg.jpg?width=1400&height=933',
+      accent: '#3b2316',
+    },
+    {
+      id: 'citrus-almond',
+      name: { en: 'Zesty Lemon & Toasted Almond', sq: 'Limon i Freskët & Bajame' },
+      image: 'https://framerusercontent.com/images/qMrFhbJkHZMXFTAGRQSAne88MzU.jpg?width=1400&height=933',
+      accent: '#d99a26',
+    },
+  ],
+  cakeGallery: [
+    {
+      image: 'https://framerusercontent.com/images/aDQwHNmAbPm5cRtXpispFjbWs6E.jpg?width=1400&height=933',
+      caption: { en: 'Whipped Berry Mascarpone Finish', sq: 'Krem Frutash Pylli & Maskarpone' },
+    },
+    {
+      image: 'https://framerusercontent.com/images/BpinFkTQXNQoAgaZpxOcI8oFRU.jpg?width=1400&height=933',
+      caption: { en: 'Velvet Dark Cocoa Ribbon', sq: 'Shkëlqim Kakaoje të Zezë' },
+    },
+    {
+      image: 'https://framerusercontent.com/images/kfKu6TgUT43wHqZooC5JeeG3Znc.jpg?width=1400&height=933',
+      caption: { en: 'Morning Pastry Catering Trays', sq: 'Tabaka me Pastiçeri për Evente' },
+    },
+  ],
+};
+
+export const OVEN_SCHEDULE = [
+  {
+    hour: 7,
+    timeLabel: '07:00',
+    title: { en: 'First Croissant Bake', sq: 'Furra e Parë e Kroasantëve' },
+    items: { en: 'Butter Croissants, Espresso & Flat Whites', sq: 'Kroasant me Gjalpë, Ekspres & Flat White' },
+    image: 'https://framerusercontent.com/images/Tbn45GnJxmeGLkNNUfgXVjMTau8.jpg?width=1400&height=934',
+  },
+  {
+    hour: 9,
+    timeLabel: '08:30',
+    title: { en: 'Glazed Cinnamon & Almond Trays', sq: 'Rolet me Kanellë & Danish Bajame' },
+    items: { en: 'Warm Cinnamon Rolls, Almond Danish & Blueberry Muffins', sq: 'Role me Kanellë, Danish me Bajame & Mafin' },
+    image: 'https://framerusercontent.com/images/QDkDL3bupitc8upXd4lcK8MKo.jpg?width=1400&height=933',
+  },
+  {
+    hour: 11,
+    timeLabel: '10:30',
+    title: { en: 'Sponge Cakes & Citrus Loaves', sq: 'Tortat & Keku me Limon' },
+    items: { en: 'Vanilla Berry Cake, Lemon Loaf & Matcha Service', sq: 'Tortë Vaniljeje, Kek Limoni & Matcha' },
+    image: 'https://framerusercontent.com/images/FQFckDJtv65duCARwRIs3qiCeuc.jpg?width=1400&height=933',
+  },
+  {
+    hour: 15,
+    timeLabel: '14:30',
+    title: { en: 'Afternoon Cookie & Fudge Batch', sq: 'Biskotat e Pasdites & Çokollatë' },
+    items: { en: 'Classic Chocolate Cookies, Fudge Slices & Iced Lattes', sq: 'Biskota me Çokollatë, Fudge & Latte të Ftohta' },
+    image: 'https://framerusercontent.com/images/cZ5ToTgTZqKbiWk4JBF3D63U0.jpg?width=1400&height=933',
+  },
+];
+
+export const JOURNAL_ARTICLES = [
+  {
+    id: 'lamination-craft',
+    tag: { en: 'Bakehouse Craft', sq: 'Mjeshtëria e Furrës' },
+    readTime: { en: '4 min read', sq: '4 min lexim' },
+    image: 'https://framerusercontent.com/images/ytVKCFJ9kTRwvXN6TtVazbP0qjk.jpg?width=1400&height=933',
+    title: {
+      en: 'Why Our Croissant Dough Rests 48 Hours Before Touching Heat',
+      sq: 'Pse Brumi i Kroasantëve Pushon 48 Orë Para Pjekjes',
+    },
+    excerpt: {
+      en: 'Cold fermentation unlocks honeyed wheat aroma and crisp honeycomb layers that shatter gently at first bite.',
+      sq: 'Fermentimi i ftohtë zgjon aromën natyrale të grurit dhe krijon shtresa krokante që shkrihen në gojë.',
+    },
+    body: {
+      en: 'In our Tirana kitchen, lamination never rushes. We fold cultured butter into chilled dough over two mornings, giving yeast time to build delicate gas pockets. When the tray enters our stone deck oven at 6:15 AM, steam lifts each paper-thin fold into golden perfection.',
+      sq: 'Në kuzhinën tonë në Tiranë, laminimi nuk nxitohet kurrë. Palosim gjalpin e freskët në brumin e ftohur përgjatë dy mëngjeseve, duke i dhënë kohë brumit të krijojë shtresa të lehta. Kur tepsia hyn në furrë në 06:15, avulli ngre çdo shtresë në ngjyrë të artë.',
+    },
+  },
+  {
+    id: 'coffee-pairing',
+    tag: { en: 'Coffee Bar', sq: 'Kafeneja' },
+    readTime: { en: '3 min read', sq: '3 min lexim' },
+    image: 'https://framerusercontent.com/images/81KjztRiWkp7TNW6Yo52AOeQJE.jpg?width=1400&height=933',
+    title: {
+      en: 'Dialing In Espresso to Balance Cultured Butter & Citrus',
+      sq: 'Si e Balancojmë Ekspresin me Gjalpin dhe Agrumet',
+    },
+    excerpt: {
+      en: 'How roast sweetness, microfoam texture, and grind temperature shape the morning pairing ritual.',
+      sq: 'Sekreti i pjekjes së kafes, teksturës së qumështit dhe kombinimit të duhur me pastiçerinë.',
+    },
+    body: {
+      en: 'Our Head Barista Ardit calibrates our espresso every morning before doors open at 7 AM. By highlighting roasted hazelnut and dark cocoa notes with bright caramel finish, a Flat White cuts cleanly through buttery Almond Danish without overpowering delicate vanilla cream.',
+      sq: 'Kryebaristi ynë Ardit kalibron mullirin e kafes çdo mëngjes para orës 07:00. Me nota lajthie të pjekur dhe kakaoje, një Flat White plotëson në mënyrë perfekte shijen e Danishit me bajame.',
+    },
+  },
+  {
+    id: 'tirana-gatherings',
+    tag: { en: 'Community', sq: 'Komuniteti' },
+    readTime: { en: '3 min read', sq: '3 min lexim' },
+    image: 'https://framerusercontent.com/images/I0sGBISbFDjrz29nIVhbDVOO4s.jpg?width=1400&height=933',
+    title: {
+      en: 'Slow Mornings on Myslym Shyri: Designing a Warm Neighborhood Table',
+      sq: 'Mëngjese të Qeta te Myslym Shyri: Një Tryezë Lagjeje plot Ngrohtësi',
+    },
+    excerpt: {
+      en: 'From sunrise espresso regulars to Saturday family cake pickups, every corner was built for unhurried conversation.',
+      sq: 'Që nga ekspresi i parë i mëngjesit te tortat familjare të fundjavës, çdo detaj fton qetësi.',
+    },
+    body: {
+      en: 'We designed Artizan Bakery around warmth you can smell from the sidewalk—open pastry counters, stoneware cups, and playlists tuned to quiet mornings. Thank you to our Tirana neighbors for sharing 340+ kind reviews with us.',
+      sq: 'E projektuam Artizan Bakery rreth ngrohtësisë që ndihet që në trotuar—banak të hapur, filxhanë qeramike dhe muzikë të qetë mëngjesi. Faleminderit fqinjëve tanë në Tiranë për mbi 340 vlerësime të ngrohta.',
+    },
+  },
+];
+
 export const GALLERY_ITEMS = [
   {
     id: 'pastries',
+    category: 'oven',
+    slug: 'butter-croissant',
     image: 'https://framerusercontent.com/images/XEPz4o8TfM4BucHWc2fcoadG2E.jpg?width=1400&height=933',
     title: { en: 'Fresh Pastries', sq: 'Pastiçeri e Freskët' },
   },
   {
     id: 'espresso',
+    category: 'coffee',
+    slug: 'espresso',
     image: 'https://framerusercontent.com/images/9veAfLg1H10DkdMSYALDzEqnKuU.jpg?width=1400&height=933',
     title: { en: 'Espresso Being Poured', sq: 'Ekspresi duke u Shërbyer' },
   },
   {
     id: 'cakes',
+    category: 'cakes',
+    slug: 'vanilla-berry-cake',
     image: 'https://framerusercontent.com/images/yAuHsy2i5drZbKQX2QLIeHfxA.jpg?width=1400&height=933',
     title: { en: 'Cake Slices', sq: 'Feta Tortash Artizanale' },
   },
   {
     id: 'counter',
+    category: 'space',
+    slug: 'cinnamon-roll',
     image: 'https://framerusercontent.com/images/FARSQFt6AXwDrwpXKo8wjYjgU.jpg?width=1400&height=933',
     title: { en: 'The Bakery Counter', sq: 'Banaku i Furrës' },
   },
   {
     id: 'team',
+    category: 'space',
+    slug: 'flat-white',
     image: 'https://framerusercontent.com/images/g4lWY8xB1s15Pl953nf2HRiWe4.jpg?width=1400&height=933',
     title: { en: 'Team Moments', sq: 'Momente të Ekipit' },
   },
   {
     id: 'seating',
+    category: 'space',
+    slug: 'iced-latte',
     image: 'https://framerusercontent.com/images/JGLQD7gaM5UFIXRchKrL4mNQeGw.jpg?width=1400&height=2100',
     title: { en: 'Cozy Seating', sq: 'Këndi i Ngrohtë' },
+  },
+];
+
+export const LOOKBOOK_GALLERY = [
+  ...GALLERY_ITEMS,
+  {
+    id: 'croissant-layers',
+    category: 'oven',
+    slug: 'butter-croissant',
+    image: 'https://framerusercontent.com/images/ytVKCFJ9kTRwvXN6TtVazbP0qjk.jpg?width=1400&height=933',
+    title: { en: 'Honeycomb Croissant Crumb', sq: 'Shtresa Kroasanti' },
+  },
+  {
+    id: 'flatwhite-pour',
+    category: 'coffee',
+    slug: 'flat-white',
+    image: 'https://framerusercontent.com/images/mMC0Rnx4vK6vOPvsAMnc33rDCbc.jpg?width=1400&height=933',
+    title: { en: 'Silky Microfoam Pour', sq: 'Shkumë e Mëndafshtë' },
+  },
+  {
+    id: 'berry-slice',
+    category: 'cakes',
+    slug: 'vanilla-berry-cake',
+    image: 'https://framerusercontent.com/images/aDQwHNmAbPm5cRtXpispFjbWs6E.jpg?width=1400&height=933',
+    title: { en: 'Berry Cream Layer Cake', sq: 'Tortë me Fruta Pylli' },
+  },
+  {
+    id: 'cinnamon-tray',
+    category: 'oven',
+    slug: 'cinnamon-roll',
+    image: 'https://framerusercontent.com/images/QDkDL3bupitc8upXd4lcK8MKo.jpg?width=1400&height=933',
+    title: { en: 'Warm Cinnamon Tray', sq: 'Tepsia me Kanellë' },
+  },
+  {
+    id: 'cookie-stack',
+    category: 'cakes',
+    slug: 'classic-chocolate-cookie',
+    image: 'https://framerusercontent.com/images/cZ5ToTgTZqKbiWk4JBF3D63U0.jpg?width=1400&height=933',
+    title: { en: 'Chocolate Chunk Stack', sq: 'Biskota me Çokollatë' },
+  },
+  {
+    id: 'matcha-whisk',
+    category: 'coffee',
+    slug: 'matcha-latte',
+    image: 'https://framerusercontent.com/images/4UVYNopJtoGqThoLtSvryHFyADk.jpg?width=1400&height=933',
+    title: { en: 'Hand-Whisked Matcha', sq: 'Matcha me Dorë' },
+  },
+  {
+    id: 'fudge-gloss',
+    category: 'cakes',
+    slug: 'chocolate-fudge-slice',
+    image: 'https://framerusercontent.com/images/jlebu6kbto6UyFFJXEyRudMuWg.jpg?width=1400&height=933',
+    title: { en: 'Dark Ganache Fudge', sq: 'Ganache Çokollate' },
+  },
+  {
+    id: 'almond-crust',
+    category: 'oven',
+    slug: 'almond-danish',
+    image: 'https://framerusercontent.com/images/kfKu6TgUT43wHqZooC5JeeG3Znc.jpg?width=1400&height=933',
+    title: { en: 'Toasted Almond Frangipane', sq: 'Danish me Bajame' },
+  },
+  {
+    id: 'iced-caramel-pour',
+    category: 'coffee',
+    slug: 'iced-caramel-latte',
+    image: 'https://framerusercontent.com/images/TDj9WvahmG2C6MPhu8iPxsWpeo.jpg?width=1400&height=933',
+    title: { en: 'Chilled Caramel Swirl', sq: 'Latte me Karamel' },
+  },
+  {
+    id: 'citrus-glaze',
+    category: 'cakes',
+    slug: 'lemon-loaf',
+    image: 'https://framerusercontent.com/images/qMrFhbJkHZMXFTAGRQSAne88MzU.jpg?width=1400&height=933',
+    title: { en: 'Glazed Citrus Loaf', sq: 'Kek me Limon' },
+  },
+  {
+    id: 'blueberry-bake',
+    category: 'oven',
+    slug: 'blueberry-muffin',
+    image: 'https://framerusercontent.com/images/nnNRcps35GOZLq7LyHTGVFEWQ.jpg?width=1400&height=933',
+    title: { en: 'Wild Blueberry Muffins', sq: 'Mafin me Boronica' },
+  },
+  {
+    id: 'espresso-crema',
+    category: 'coffee',
+    slug: 'espresso',
+    image: 'https://framerusercontent.com/images/81KjztRiWkp7TNW6Yo52AOeQJE.jpg?width=1400&height=933',
+    title: { en: 'Golden Espresso Crema', sq: 'Krema e Ekspresit' },
   },
 ];
 
@@ -927,8 +1222,8 @@ export const ABOUT_FAQS = [
   {
     q: { en: 'Can I order a custom cake?', sq: 'A mund të porosis një tortë të personalizuar?' },
     a: {
-      en: 'We welcome custom celebration cake orders. Contact us at least 48 hours ahead with your preferred date, size and flavors.',
-      sq: 'Mirëpresim porosi për torta festash. Na kontaktoni të paktën 48 orë më parë me datën dhe shijen e preferuar.',
+      en: 'We welcome custom celebration cake orders. Use our Custom Cakes builder or contact us 48 hours ahead.',
+      sq: 'Mirëpresim porosi për torta festash. Përdorni faqen Tortat Speciale ose na kontaktoni 48 orë më parë.',
     },
   },
   {
@@ -941,8 +1236,8 @@ export const ABOUT_FAQS = [
   {
     q: { en: 'Can I place a large or event order?', sq: 'A bëni porosi për evente ose grupe të mëdha?' },
     a: {
-      en: 'Absolutely. Send us your event date, guest count and pastry selection via our Contact page so our bakers can prepare.',
-      sq: 'Patjetër. Na dërgoni datën e eventit dhe numrin e personave në faqen Kontakt që t’ju përgatisim kutitë tona.',
+      en: 'Absolutely. Send us your event date, guest count and pastry selection via our Custom Cakes or Contact page.',
+      sq: 'Patjetër. Na dërgoni datën e eventit dhe numrin e personave në faqen Tortat Speciale ose Kontakt.',
     },
   },
 ];
@@ -958,8 +1253,8 @@ export const CONTACT_FAQS = [
   {
     q: { en: 'Can I reserve a cake or pastry box?', sq: 'A mund të rezervoj një tortë ose kuti me ëmbëlsira?' },
     a: {
-      en: 'Yes! Use the Order Now bag or send us a message with your pickup time and we will confirm promptly.',
-      sq: 'Po! Përdorni shportën Porosit Tani ose na dërgoni një mesazh me orarin e marrjes.',
+      en: 'Yes! Use the Order Now bag or Custom Cakes studio and we will confirm promptly.',
+      sq: 'Po! Përdorni shportën Porosit Tani ose studion e Tortave Speciale dhe do t’ju konfirmojmë menjëherë.',
     },
   },
   {
