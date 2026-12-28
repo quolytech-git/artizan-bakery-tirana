@@ -593,16 +593,17 @@
     height: 285px;
   }
   .hero-roll-back {
-    width: 270px;
+    width: 82%;
     height: 185px;
     top: 12px;
     left: 0;
   }
   .hero-roll-front {
-    width: 255px;
+    width: 76%;
     height: 145px;
     top: 125px;
-    left: 68px;
+    left: auto;
+    right: 0;
   }
   .hero-intro {
     order: 1;
